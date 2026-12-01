@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1c1830"/><stop offset=".55" stop-color="#563044"/><stop offset="1" stop-color="#d18a66"/></linearGradient>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f3d9ac"/><stop offset="1" stop-color="#9b5c48"/></linearGradient>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#fff2c6"/><stop offset="1" stop-color="#e7a04f"/></linearGradient>
+ <pattern id="stars" width="110" height="100" patternUnits="userSpaceOnUse"><circle cx="12" cy="18" r="2" fill="#fff0c9" opacity=".7"/><circle cx="72" cy="57" r="1.5" fill="#fff" opacity=".6"/></pattern>
+</defs>
+<rect width="1800" height="1100" fill="url(#sky)"/><rect width="1800" height="650" fill="url(#stars)"/>
+<circle cx="1470" cy="180" r="90" fill="#ffe6b0" opacity=".7"/>
+<!-- palace silhouette -->
+<path d="M0 700 L0 590 150 590 150 500 250 500 250 410 350 410 350 500 450 500 450 590 600 590 600 470 720 470 720 340 820 340 820 470 980 470 980 340 1080 340 1080 470 1200 470 1200 590 1350 590 1350 500 1450 500 1450 410 1550 410 1550 500 1650 500 1650 590 1800 590 1800 1100 0 1100Z" fill="#3a2635" opacity=".85"/>
+<path d="M120 650 L120 500 250 420 380 500 380 650 M680 650 L680 430 900 290 1120 430 1120 650 M1420 650 L1420 500 1550 420 1680 500 1680 650" fill="url(#wall)" stroke="#f8dca8" stroke-width="12"/>
+<path d="M620 480 L900 270 1180 480Z" fill="#7c3d4b" stroke="#f6d59d" stroke-width="14"/>
+<path d="M780 390 L900 180 1020 390Z" fill="#b46c55" stroke="#f6d59d" stroke-width="10"/>
+<path d="M850 650 V510 Q900 430 950 510 V650 M180 650 V540 Q250 460 320 540 V650 M1480 650 V540 Q1550 460 1620 540 V650" fill="#5a2d3d" stroke="#f9dba7" stroke-width="12"/>
+<path d="M865 650 V525 Q900 480 935 525 V650 M205 650 V550 Q250 500 295 550 V650 M1505 650 V550 Q1550 500 1595 550 V650" fill="url(#light)" opacity=".8"/>
+<!-- front entrance and steps -->
+<rect x="770" y="610" width="260" height="310" fill="#5a2c3c" stroke="#f4d29b" stroke-width="14"/><path d="M825 920 V710 Q900 600 975 710 V920" fill="url(#light)"/>
+<path d="M710 920 H1090 L1180 1000 H620Z M560 1000 H1240 L1340 1080 H460Z" fill="#d5a276" stroke="#f5d8a8" stroke-width="8"/>
+<!-- decorative columns -->
+<g fill="#f5d7a4" stroke="#9c5a4c" stroke-width="5"><rect x="650" y="490" width="35" height="240"/><rect x="1115" y="490" width="35" height="240"/><rect x="100" y="540" width="25" height="190"/><rect x="375" y="540" width="25" height="190"/><rect x="1400" y="540" width="25" height="190"/><rect x="1675" y="540" width="25" height="190"/></g>
+<!-- warm string lights -->
+<path d="M80 380 Q450 700 900 380 Q1350 700 1720 380" fill="none" stroke="#f7d89a" stroke-width="5" opacity=".8"/>
+<g fill="#ffe8a7"><circle cx="160" cy="440" r="9"/><circle cx="310" cy="520" r="9"/><circle cx="480" cy="560" r="9"/><circle cx="650" cy="520" r="9"/><circle cx="820" cy="430" r="9"/><circle cx="980" cy="430" r="9"/><circle cx="1150" cy="520" r="9"/><circle cx="1320" cy="560" r="9"/><circle cx="1490" cy="520" r="9"/><circle cx="1640" cy="440" r="9"/></g>
+<!-- garden foreground -->
+<path d="M0 900 Q400 820 800 920 T1800 900 V1100 H0Z" fill="#202c2b"/>
+<g fill="#b64c68"><circle cx="120" cy="900" r="28"/><circle cx="180" cy="930" r="22"/><circle cx="360" cy="900" r="25"/><circle cx="1450" cy="920" r="28"/><circle cx="1530" cy="890" r="23"/><circle cx="1690" cy="930" r="28"/></g>
+<g fill="#f4c47c"><circle cx="120" cy="900" r="8"/><circle cx="360" cy="900" r="8"/><circle cx="1450" cy="920" r="8"/><circle cx="1690" cy="930" r="8"/></g>
+<rect width="1800" height="1100" fill="#130e1d" opacity=".2"/>
+</svg>
